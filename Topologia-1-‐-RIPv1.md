@@ -1,5 +1,3 @@
-# Topología 1 - Sección 2, Grupo 5
-
 ## R1
 ```
 enable
