@@ -1,3 +1,5 @@
+**RIPv1:** protocolo de enrutamiento dinámico de vector distancia. Decide la mejor ruta usando el número de saltos y es una versión con clase, por lo que no incluye la máscara de subred en sus actualizaciones.
+
 ## R1
 ```
 enable
