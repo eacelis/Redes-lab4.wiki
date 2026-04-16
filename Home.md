@@ -1,3 +1,3 @@
 # Home
 
-# [[Topologia 1 - RIPv1]]
+# [Topologia 1 - RIPv1]
