@@ -1,4 +1,5 @@
-**RIPv1:** protocolo de enrutamiento dinámico de vector distancia. Decide la mejor ruta usando el número de saltos y es una versión con clase, por lo que no incluye la máscara de subred en sus actualizaciones.
+# RIPv1
+RIPv1 es un protocolo de enrutamiento de **vector-distancia**. Su métrica es el **número de saltos**, por lo que elige la ruta con menos routers intermedios. Tiene un límite máximo de **15 saltos** y, al ser una versión **con clase**, no envía la máscara de subred en sus actualizaciones; por eso requiere que los dispositivos usen una misma máscara dentro de la red anunciada. Además, envía actualizaciones periódicas de la tabla de enrutamiento completa. 
 
 ## R1
 ```
