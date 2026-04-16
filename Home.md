@@ -1,6 +1,6 @@
 # Laboratorio 4
 
-Configuración y verificación de protocolos de enrutamiento en distintas topologías de red.
+En este laboratorio se trabaja la configuración y verificación de protocolos de enrutamiento dinámico en distintas topologías de red, usando IPv4 e IPv6. A lo largo de las actividades se implementan escenarios con **RIPv1, OSPF, BGP, RIPng y OSPFv3** en Cisco Packet Tracer.
 
 ## Contenido
 - [Topologia 1 ‐ RIPv1](https://github.com/eacelis/Redes-lab4/wiki/Topologia-1-%E2%80%90-RIPv1)
