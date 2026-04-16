@@ -80,7 +80,7 @@ Subnet mask: 255.255.255.0
 Default gateway: 192.168.40.1
 ```
 
-## RIPv1 - R1
+## R1 - RIPv1
 ```
 enable
 configure terminal
@@ -92,7 +92,7 @@ end
 copy running-config startup-config
 ```
 
-## RIPv1 - R2
+## R2 - RIPv1
 ```
 enable
 configure terminal
@@ -105,7 +105,7 @@ end
 copy running-config startup-config
 ```
 
-## RIPv1 - R3
+## R3 - RIPv1
 ```
 enable
 configure terminal
