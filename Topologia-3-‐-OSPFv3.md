@@ -137,12 +137,3 @@ exit
 end
 copy running-config startup-config
 ```
-
-## Verificación
-```bash
-show ipv6 ospf neighbor
-show ipv6 protocols
-show ipv6 route
-```
-
-En `show ipv6 ospf neighbor` los vecinos deben aparecer en estado `FULL` para confirmar que la adyacencia OSPFv3 quedó bien formada.
