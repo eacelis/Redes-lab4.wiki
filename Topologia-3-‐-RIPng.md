@@ -1,5 +1,5 @@
 # RIPng
-RIPng (Routing Information Protocol Next Generation) es la versión de RIP para IPv6. Es un protocolo de enrutamiento de vector distancia, basado en RIPv2, que mantiene la misma limitación de 15 saltos. A diferencia de RIP para IPv4, en RIPng no se usa el comando `network`; la activación del protocolo se hace directamente sobre cada interfaz con `ipv6 rip <nombre> enable`.
+RIPng (Routing Information Protocol Next Generation) es la versión de RIP diseñada para trabajar con IPv6. Es un protocolo de enrutamiento vector-distancia, así que decide por dónde enviar el tráfico usando principalmente el número de saltos como métrica, y mantiene el mismo límite de 15 saltos que RIP tradicional. Además, se basa en RIPv2, pero en Cisco se diferencia porque no se configura con el comando network, sino que se habilita directamente en cada interfaz con ipv6 rip <nombre> enable. Su función es permitir que los routers compartan rutas IPv6 de forma dinámica para que la red aprenda automáticamente cómo llegar a redes remotas.
 
 ## R1
 ```bash
