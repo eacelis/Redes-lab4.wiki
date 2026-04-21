@@ -1,5 +1,5 @@
 # OSPF
-OSPF es un protocolo de enrutamiento de **estado de enlace** y de **estándar abierto**. Cada router construye una vista de la topología de red a partir de la información recibida de los demás routers y calcula la mejor ruta usando el algoritmo **SPF de Dijkstra**. Su métrica es el **costo**, que se basa en el **ancho de banda**, por lo que normalmente converge mejor y toma decisiones más precisas que RIP en redes más complejas. 
+OSPF (Open Shortest Path First) es un protocolo de enrutamiento de **estado de enlace** y de **estándar abierto**. Cada router construye una vista de la topología de red a partir de la información recibida de los demás routers y calcula la mejor ruta usando el algoritmo **SPF de Dijkstra**. Su métrica es el **costo**, que se basa en el **ancho de banda**, por lo que normalmente converge mejor y toma decisiones más precisas que RIP en redes más complejas. 
 
 ## R1
 ```
