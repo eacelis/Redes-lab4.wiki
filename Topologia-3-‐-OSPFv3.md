@@ -1,5 +1,5 @@
 # OSPFv3
-OSPFv3 (Open Shortest Path First version 3) es un protocolo de enrutamiento de estado de enlace para redes IPv6. A diferencia de los protocolos vector distancia, OSPFv3 construye una vista de la topología de la red y selecciona la mejor ruta usando una métrica llamada costo, asociada al ancho de banda. En IPv6, OSPFv3 se configura creando el proceso con `ipv6 router ospf`, asignando manualmente un `router-id` y habilitando el protocolo por interfaz con `ipv6 ospf 1 area 0`. Para la topología 3 del laboratorio con sección 2 y grupo 5, las direcciones quedan así:
+OSPFv3 (Open Shortest Path First version 3) es un protocolo de enrutamiento de estado de enlace para redes IPv6. Permite que los routers intercambien información de la red y calculen automáticamente la mejor ruta hacia cada destino usando una métrica de costo basada en el ancho de banda.
 
 ## R1
 ```bash
