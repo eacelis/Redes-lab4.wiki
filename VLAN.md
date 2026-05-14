@@ -1,7 +1,5 @@
 # Laboratorio 5 — Administración de VLANs
 
-## 2. Direccionamiento de PCs
-
 ### PC-A
 
 ```text
