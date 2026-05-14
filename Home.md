@@ -9,4 +9,6 @@ En este laboratorio se trabaja la configuración y verificación de protocolos d
 - [Topologia 3 - OSPFv3](https://github.com/eacelis/Redes-lab4/wiki/Topologia-3-%E2%80%90-OSPFv3)
 - [Topologia 3 - RIPng](https://github.com/eacelis/Redes-lab4/wiki/Topologia-3-%E2%80%90-RIPng)
 
+# Laboratorio 5
 
+- [VLAN](https://github.com/eacelis/Redes-lab4/wiki/VLAN)
